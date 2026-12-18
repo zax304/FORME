@@ -1,9 +1,0 @@
-id,name,category,price,stock,image,description,tag,active
-1,The Everyday Shirt,Tops,28000,12,https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80,Soft cotton · Ivory,Bestseller,yes
-2,Classic Denim,Bottoms,35000,5,https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80,Structured denim · Blue,,yes
-3,Everyday Tee,Tops,16500,18,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80,Cotton jersey · Sand,,yes
-4,Daily Carry Bag,Accessories,42000,4,https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80,Textured finish · Espresso,New,yes
-5,Relaxed Trouser,Bottoms,32000,7,https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=800&q=80,Lightweight twill · Stone,,yes
-6,Soft Knit Top,Tops,24000,9,https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80,Fine-gauge knit · Charcoal,,yes
-7,Weekend Edit,Accessories,19500,6,https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80,Versatile essential · Neutral,,yes
-8,City Trouser,Bottoms,36000,3,https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80,Clean tailoring · Black,,yes
